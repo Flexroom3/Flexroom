@@ -44,6 +44,6 @@
     ]
   },
   "devDependencies": {
-    "postcss": "^8.5.13"
+    "postcss": "^8.5.18"
   }
 }
